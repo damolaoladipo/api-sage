@@ -14,7 +14,7 @@ export function ContactDetail({ icon: Icon, title, value, href }: DirectContact)
     <a href={href} className="group block h-full">
       <Card className="border-2 shadow-sm transition-all duration-300 hover:shadow-lg hover:border-primary/50 h-full">
         <CardContent className="flex items-center space-x-4 p-4 sm:p-6">
-          <div className="flex-shrink-0 size-10 items-center justify-center rounded-full bg-primary/10 transition-colors group-hover:bg-primary/20">
+          <div className="flex size-10 items-center justify-center rounded-full bg-primary/10 transition-colors group-hover:bg-primary/20">
             <Icon className="size-5 text-primary" />
           </div>
           <div>
@@ -27,12 +27,6 @@ export function ContactDetail({ icon: Icon, title, value, href }: DirectContact)
   );
 }
 
-
-// components/ContactCard.tsx
-
-
-
-// Assuming the data interface is imported from your data file
 
 
 /**

@@ -46,7 +46,7 @@ export default function HeroSection() {
           <div className="relative pt-24">
             <div className="absolute inset-0 -z-10 size-full [background:radial-gradient(125%_125%_at_50%_100%,transparent_0%,var(--color-background)_75%)]"></div>
 
-            <div className="mx-auto max-w-5xl px-6">
+            <div className="mx-auto px-6">
               <div className="sm:mx-auto lg:mt-0 lg:mr-auto text-left">
 
                 <div className="flex items-center text-sm text-neutral-700 dark:text-neutral-400">
@@ -144,7 +144,7 @@ export default function HeroSection() {
               }}
             >
               <div className="relative mt-8 overflow-hidden px-2 sm:mt-12 md:mt-20  mb-10 md:-mr-6">
-                <div className="bg-background relative mx-auto max-w-5xl overflow-hidden rounded-md border p-4 ">
+                <div className="bg-background relative mx-auto  overflow-hidden rounded-md border p-4 ">
                   {/* The video will replace the Image components. */}
                   <iframe
                     className="relative z-2 w-full rounded-2xl aspect-video"

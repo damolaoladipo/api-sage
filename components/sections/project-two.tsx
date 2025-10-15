@@ -6,7 +6,7 @@ import { ProjectTwo } from "@/_data/projects";
 
 export default function ProjectTwoSection() {
   const cards = data.map((card, index) => (
-    <Card key={card.src} card={card} index={index} />
+    <Card key={card.src} card={card} index={index}  className="cursor-pointer"/>
   ));
 
   return (
@@ -39,7 +39,7 @@ const data = [
   {
     category: "",
     title: "",
-    src: "/blocks/firstbank/sign-in-1.png",
+    src: "/blocks/firstbank/mockups.png",
     content: "",
   },
   {
@@ -52,14 +52,7 @@ const data = [
   {
     category: "",
     title: "",
-    src: "/blocks/firstbank/sign-in-3.png",
-    content: "",
-  },
-
-  {
-    category: "",
-    title: "",
-    src: "/blocks/firstbank/sign-in-4.png",
+    src: "/blocks/firstbank/lifestyle-2.png",
     content: "",
   },
 
@@ -67,6 +60,19 @@ const data = [
     category: "",
     title: "",
     src: "/blocks/firstbank/sign-in-5.png",
+    content: "",
+  },
+
+  {
+    category: "",
+    title: "",
+    src: "/blocks/firstbank/lifestyle.png",
+    content: "",
+  },
+   {
+    category: "",
+    title: "",
+    src: "/blocks/firstbank/sign-in-4.png",
     content: "",
   },
 ];

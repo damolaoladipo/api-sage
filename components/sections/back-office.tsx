@@ -10,12 +10,12 @@ export default function BackOfficeSection() {
       key={card.src}
       card={card}
       index={index}
-      className="w-[22rem] h-[28rem] sm:w-[26rem] sm:h-[30rem] lg:w-[60rem] lg:h-[36rem]"
+      className="w-[22rem] h-[28rem] sm:w-[26rem] sm:h-[30rem] lg:w-[60rem] lg:h-[36rem]  cursor-pointer"
     />
   ));
 
   return (
-    <section className="w-full px-6 py-10 md:py-20">
+    <section className="px-6 py-10 md:py-20">
       <h2 className="mb-10 max-w-7xl text-left text-3xl font-semibold md:text-5xl">
         {ProjectBackOffice.heading}
       </h2>

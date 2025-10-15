@@ -26,9 +26,6 @@ export interface DirectContact {
   href: string;
 }
 
-
-// --- Data ---
-
 // 1. Direct Contact Information (Email and Phone)
 export const DIRECT_CONTACT_INFO: DirectContact[] = [
   {
@@ -47,11 +44,11 @@ export const DIRECT_CONTACT_INFO: DirectContact[] = [
     icon: XIcon,
     title: "Follow on X (Twitter)",
     value: "Follow @afo_labipaul",
-    href: "https://www.linkedin.com/in/paul-afolabi-1a2238169/",
+    href: "https://x.com/afo_labipaul",
   },
    {
     icon: Instagram,
-    title: "Youtube",
+    title: "Instagram",
     value: "Follow afolabi_paul_",
     href: "https://instagram.com/afolabi_paul_",
   },

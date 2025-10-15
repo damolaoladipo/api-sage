@@ -8,7 +8,7 @@ export default function AboutMe() {
   const { imageUrl, imageAlt, professionalSummary, sectionTitle } = ABOUT_ME_DATA;
 
   return (
-    <section className="max-w-6xl mx-auto px-6 py-16 sm:py-24">
+    <section className=" mx-auto px-6 py-16 sm:py-24">
       <div className="container mx-auto">
         
         {/* --- Main Grid Layout --- */}
@@ -32,12 +32,12 @@ export default function AboutMe() {
           {/* --- Right Column: Text Content --- */}
           <div className="flex flex-col justify-center text-left">
             {/* Section Title */}
-            <h2 className="text-sm font-semibold uppercase tracking-wider text-primary mb-4">
+            <h2 className="text-sm font-semibold uppercase tracking-wider text-primary dark:text-white mb-4">
               {sectionTitle}
             </h2>
 
             {/* Professional Summary */}
-            <p className="text-xl leading-relaxed text-muted-foreground mb-6">
+            <p className="text-xl leading-relaxed mb-6 text-primary dark:text-white">
               {/* Splitting the summary for potential emphasis or visual breaks if needed */}
               {professionalSummary.split('. ').map((sentence, index, array) => (
                 <span key={index}>

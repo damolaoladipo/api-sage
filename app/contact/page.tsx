@@ -4,7 +4,7 @@ import { ContactDetail } from "@/components/shared/contact-card";
 export default function Contact() {
   return (
     <>
-      <div className=" max-w-5xl mx-auto px-6 py-16">
+      <div className=" mx-auto px-6 py-16">
 
         <div className="container mx-auto  py-12">
 
@@ -31,17 +31,7 @@ export default function Contact() {
             />
           ))}
         </div>
-
-             {/* <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {CONNECTION_CARDS.map((card) => (
-            <ContactCard 
-              key={card.id}
-              {...card} 
-            />
-          ))}
-        </div> */}
-
-          </div>
+         </div>
         
         </div>
       </div>

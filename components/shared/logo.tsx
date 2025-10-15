@@ -35,8 +35,8 @@ const Logo = ({ large, className, ...rest }: ILogo) => {
     <div className={clsx(className, "pointer-events-auto")} {...rest}>
       <Image
         src={imageSrc}
-        alt="Damola Oladipo"
-        className={clsx("w-36 dark:w-28", large && "w-36 dark:w-28")}
+        alt="paulafolabi"
+        className={clsx("w-36", large && "w-36")}
         width={144}
         height={144}
         priority

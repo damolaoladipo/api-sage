@@ -8,9 +8,9 @@ export default function Footer() {
 
   return (
     <footer className="bg-white dark:bg-transparent">
-      <div className="relative mx-auto mt-36 w-full max-w-5xl px-6 py-12 pt-8">
+      <div className="relative mx-auto mt-36 w-full px-10 py-12 pt-8">
         <div className="mt-10 border-b mb-6">
-          <div className="mx-auto flex max-w-7xl flex-wrap items-start justify-between gap-6 pb-6">
+          <div className="mx-auto flex flex-wrap items-start justify-between gap-6 pb-6">
             <div className="flex items-start">
               <Link href="/" aria-label="go home" className="block size-fit">
                 <Logo />
@@ -98,7 +98,7 @@ export default function Footer() {
           <p className="text-sm">
             &copy; {currentYear}{" "}
             <a
-              href="https://github.com/damolaoladipo"
+              href="https://github.com/paulafolabi"
               className="transition-colors hover:text-[#a3f443]"
             >
               {brand.ownedBy}

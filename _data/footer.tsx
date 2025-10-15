@@ -1,17 +1,23 @@
-import { InstagramIcon, LinkedInIcon, XIcon, YouTubeIcon } from "@/components/shared/social-icons";
+import { EmailIcon, InstagramIcon, LinkedInIcon, XIcon, YouTubeIcon } from "@/components/shared/social-icons";
+
 
 export const footerData = {
   brand: {
     name: "Paul Afolabi",
     bio: "Paul Afolabi is a software engineer who has scaled digital banking at two of Africa’s top banks across 10+ countries, serving 100 million customers and an annual revenue of over $500K.",
     address: "",
-    telephone: "Mail me: hello@paulafolabi.com",
-    email: "paulafolabi745@gmail.com",
+    telephone: "",
+    email: "",
     buitBy: "Made with ❤️ by Damola",
     copyright: ". All rights reserved.",
     ownedBy: "Paul Afolabi",
   },
   socialLinks: [
+     {
+      href: "mailto:paulafolabi745@gmail.com",
+      label: "Email",
+      icon: EmailIcon,
+    },
     {
       href: "https://instagram.com/afolabi_paul_",
       label: "Instagram",

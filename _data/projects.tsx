@@ -12,7 +12,7 @@ export const ProjectTwo = {
 
 
 export const ProjectBackOffice = {
-  heading: "LIT App Back Offiice by First Bank",
+  heading: "LIT App Bacck Office Portal",
   url: ""
 }
 

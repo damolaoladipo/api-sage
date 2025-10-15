@@ -6,11 +6,11 @@ import { ProjectOne } from "@/_data/projects";
 
 export default function ProjectOneSection() {
   const cards = data.map((card, index) => (
-    <Card key={card.src} card={card} index={index} />
+    <Card key={card.src} card={card} index={index} className="cursor-pointer" />
   ));
 
   return (
-    <div className="w-full h-full py-20 px-10" id="projects">
+    <div className="w-full h-full py-20 px-10 cursor-pointer" id="projects" >
       <h2 className="max-w-3xl pl-4 text-4xl md:text-5xl font-medium text-left">
         {ProjectOne.heading}
       </h2>
