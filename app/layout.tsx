@@ -6,7 +6,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Header } from "@/components/shared/header";
 import { AppThemeProvider } from "@/context/theme-provider";
-import Footer from "@/components/sections/footer";
+// import Footer from "@/components/sections/footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -80,7 +80,7 @@ export default function RootLayout({
 
                   {children}
 
-              <Footer />
+              {/* <Footer /> */}
         </AppThemeProvider>
 
         <Analytics />
