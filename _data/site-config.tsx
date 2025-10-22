@@ -1,8 +1,8 @@
 export const siteConfig = {
-  name: "paulafolabi - learn and grow by doing",
+  name: "paulafolabi - software engineer",
   title: "paulafolabi",
   url: "https://www.paulafolabi.com",
-  getStartedUrl: "https://www.paulafolabi.com/login",
+  getStartedUrl: "https://www.paulafolabi.com",
   ogImage: "/blocks/og-image.png",
   products: {
     name: "lens",

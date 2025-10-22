@@ -26,6 +26,7 @@ const Home =() =>{
       {/* <FirstBank/> */}
       <ProjectTwo/>
       <BackOfficeSection/>
+      <CountryCloud/>
       <CallToAction />
       
     </main>
